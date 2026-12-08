@@ -1,0 +1,2 @@
+CMP 131 - Week 11 Lab 1!
+File modes: w, r, and a.
